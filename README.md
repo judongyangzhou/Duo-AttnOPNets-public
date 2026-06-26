@@ -2,7 +2,7 @@
 
 This repository provides the core implementation of **Duo-AttnOPNets** used in the Journal of Advances in Modeling Earth Systems manuscript:
 
-> "Duo-AttnOPNets: Advancing Global Operational Forecasting for Atmospheric Carbon Monoxide with AI-empowered 4D-Var"
+> "Duo-AttnOPNets: Advancing Global Operational Forecasting for Atmospheric Carbon Monoxide with AI-empowered 4D-Var"  (https://doi.org/10.1029/2025MS005319)
 
 The code is intended to support transparency and reproducibility of the methods presented in the paper.
 
